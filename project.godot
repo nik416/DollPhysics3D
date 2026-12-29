@@ -1,1 +1,12 @@
 
+config_version=5
+
+[application]
+
+config/name="Doll Physics 3D"
+run/main_scene="res://Main.tscn"
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
